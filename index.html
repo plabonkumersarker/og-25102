@@ -684,6 +684,41 @@
             color: #58a6ff;
             font-size: 0.95rem;
         }
+        .ratio-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 10px;
+    padding: 9px 20px;
+    background: rgba(63,185,80,0.07);
+    border: 1px solid rgba(63,185,80,0.18);
+    border-radius: 40px;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 0.82rem;
+    color: #8b949e;
+    font-family: 'Space Mono', monospace;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+.ratio-link:hover {
+    background: rgba(63,185,80,0.14);
+    border-color: rgba(63,185,80,0.4);
+    color: #c9d1d9;
+}
+.ratio-link-text {
+    color: #3fb950;
+    font-weight: 700;
+}
+.ratio-link-arrow {
+    color: #3fb950;
+    transition: transform 0.2s ease;
+}
+.ratio-link:hover .ratio-link-arrow {
+    transform: translateX(3px);
+}
 
         #scrollSmartBtn {
             display: none;
@@ -818,6 +853,10 @@
                 <span>Visitors</span>
                 <span class="visitor-count" id="visitorCount">—</span>
             </div>
+            <a class="ratio-link" href="https://plabonkumersarker.github.io/what-is-ratio/" target="_blank" rel="noopener">
+    <span class="ratio-link-text">Ratio কি?</span>
+    <span class="ratio-link-arrow">→</span>
+</a>
         </header>
 
         <div class="stats-bar" id="statsBar">
